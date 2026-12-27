@@ -1,28 +1,32 @@
-> **Live local-first app:** [Xchange Campus](https://hulax-xchange-campus.vercel.app) · Vercel production deployment is READY. User-entered records stay in this browser, not a shared database.
+# Xchange
 
-# Xchange — Pass the story on
+A second-hand textbook exchange for students. Browse listings, filter by course and condition, post your own books, and draft a message to a seller.
 
-This is a functioning campus book-exchange application, not only a project description. The new self-contained version lives in `site/` and the original React/Express implementation remains intact for reference.
+**Live:** [hulax-xchange-campus.vercel.app](https://hulax-xchange-campus.vercel.app)
 
-## Features
-- Browse, search and filter illustrative second-hand textbook listings.
-- Sort by price and condition; add, save or delete your own listings.
-- Create copyable exchange-request drafts. No seller is messaged automatically.
-- Validation and HTML escaping for user entries; changes persist in the browser.
+## What works
 
-**Demo boundary:** This is local browser storage, not a shared database. Accounts, verified sellers, payments and real multi-user messaging have not been implemented. Please don't enter private contact information.
+- Search, filter and sort listings by price and condition
+- Add, save and delete your own listings, with input validation and HTML escaping
+- Draft an exchange request you can copy and send yourself. Nothing is sent automatically.
 
-## Run & test
+The demo saves everything in your browser's local storage. There's no shared database or accounts yet, so other people won't see your listings. Don't put real contact details in it.
+
+## Run it
+
+The current app is a plain HTML, CSS and JavaScript site in `site/`:
+
 ```bash
-python -m http.server 4173 --directory site
+python -m http.server 4173 --directory site    # http://localhost:4173
 node --test tests/model.test.mjs
 ```
-Open http://localhost:4173.
 
-## Deploy
-The `vercel.json` builds the complete static `site/` app. A standalone Vercel project is available as `hulax-xchange-campus`; currently deploys are made from source files. GitHub → Vercel auto-deploy requires an additional Vercel GitHub Login Connection.
+`vercel.json` deploys the `site/` folder as is. The original React and Express version is still in the repo (`src/`, `backend/`, `server.js`) for reference.
 
-## Production roadmap
-Shared database, university identities, seller authorization, moderation, abuse reporting and secure messaging.
+## Next
 
-By Rahul Khanke / HuLaX.
+A shared database with university sign-in, seller verification, moderation and in-app messaging.
+
+---
+
+Built by [Rahul Khanke](https://portfolio.hulax.uk/) · [GitHub](https://github.com/HuLaxx)
