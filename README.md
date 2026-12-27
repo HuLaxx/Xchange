@@ -1,6 +1,6 @@
 # Xchange
 
-A second-hand textbook exchange for students. Browse listings, filter by course and condition, post your own books, and draft a message to a seller.
+A second-hand textbook exchange for students. Browse and filter listings, post your own books, and draft a message to a seller.
 
 **Live:** [hulax-xchange-campus.vercel.app](https://hulax-xchange-campus.vercel.app)
 
